@@ -7,7 +7,7 @@
     "@fortawesome/fontawesome-svg-core": "^1.2.25",
     "@fortawesome/free-solid-svg-icons": "^5.11.2",
     "@fortawesome/react-fontawesome": "^0.1.4",
-    "@hapi/hapi": "^18.4.0",
+    "@hapi/hapi": "^21.4.3",
     "lodash": "^4.17.15",
     "react": "^16.10.0",
     "react-dom": "^16.10.0",
